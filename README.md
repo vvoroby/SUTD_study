@@ -1,4 +1,4 @@
-# My first django project
+# It's my first django project
 
 ## Install
 
