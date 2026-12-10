@@ -1,1 +1,5 @@
-"# SUTD_study" 
+# First django project
+
+## Install
+
+## Run
