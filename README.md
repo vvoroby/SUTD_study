@@ -1,7 +1,6 @@
 # My first django project
 
-## Так т
-о вот 
+## Так то вот 
 
 ## Install
 
