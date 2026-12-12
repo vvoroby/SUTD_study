@@ -7,25 +7,6 @@
 - Python 3.14
 - Django 6.1.4
 
-## Структура проекта
-
-PythonProject/
-├── manage.py
-├── requirements.txt
-├── README.md
-└── my_blog/
-    ├── settings.py
-    ├── urls.py
-    ├── views.py
-    ├── static/
-    │   └── css/
-    │       └── base.css
-    └── templates/
-        ├── base.html
-        ├── index.html
-        ├── about.html
-        └── post.html
-
 ## Установка с нуля
 
 1. Склонируйте репозиторий (или распакуйте архив с проектом):
