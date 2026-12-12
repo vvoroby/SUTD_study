@@ -51,4 +51,3 @@ PythonProject/
 4. Установите зависимости:
 
    pip install -r requirements.txt
-
