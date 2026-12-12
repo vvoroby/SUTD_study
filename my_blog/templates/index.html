@@ -1,7 +1,15 @@
 {% extends 'base.html' %}
 
 {% block content %}
-<h1>{{ title }}</h1>
+    <p class="intro">{{ intro }}</p>
 
-<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At distinctio eaque earum molestias nostrum quas sapiente, sunt veritatis. Consectetur dolore dolores ducimus esse ipsam iste molestias nihil nisi nostrum vel.</p>
+    <div class="cards">
+        {% for post in posts %}
+            <a class="card" href="/posts/{{ post.id }}/">
+                <h2 class="card-title">{{ post.title }}</h2>
+                <p class="card-text">{{ post.text|truncatewords:15 }}</p>
+                <span class="card-link">Читать</span>
+            </a>
+        {% endfor %}
+    </div>
 {% endblock %}

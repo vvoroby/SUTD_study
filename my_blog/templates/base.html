@@ -1,29 +1,32 @@
+{% load static %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <title>{{ title }}</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
 </head>
 <body>
 <div class="container">
-    <div class="header">
-        Header
-    </div>
 
-    <div class="sidebar">
-        <ul>
+    <header class="header">
+        <nav class="menu">
             {% for key, value in menu.items %}
-            <li><a href="{{ value }}">{{ key }}</a></li>
+                <a href="{{ value }}">{{ key }}</a>
             {% endfor %}
-        </ul>
-    </div>
+        </nav>
+    </header>
 
-    <div class="content">
+    <main class="content">
+        <h1 class="page-title">{{ title }}</h1>
         {% block content %}
         {% endblock %}
-    </div>
+    </main>
+
+    <footer class="footer">
+        by vvoroby
+    </footer>
 
 </div>
-
 </body>
 </html>
