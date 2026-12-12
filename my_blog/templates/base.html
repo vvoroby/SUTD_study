@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        Header
+    </div>
+
+    <div class="sidebar">
+        <ul>
+            {% for key, value in menu.items %}
+            <li><a href="{{ value }}">{{ key }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="content">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+</div>
+
+</body>
+</html>
