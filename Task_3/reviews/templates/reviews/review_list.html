@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Книга отзывов</title>
+</head>
+<body>
+    <h1>Книга отзывов</h1>
+
+    {% for review in reviews %}
+        <article>
+            <h2>{{ review.full_name }}</h2>
+            <p>{{ review.text|linebreaksbr }}</p>
+        </article>
+    {% empty %}
+        <p>Проверенных отзывов пока нет.</p>
+    {% endfor %}
+
+    <h2>Добавить отзыв</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>
